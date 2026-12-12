@@ -161,10 +161,10 @@ export default function HomePage() {
 
             <div className="infra-item">
               <h3 className="infra-item-title">
-                🏥 초음파 · 저선량 CT 원내 정밀검사
+                🏥 원내 저선량 CT · 정밀 초음파
               </h3>
               <p>
-                복부·심장·갑상선·경동맥 초음파(GE LOGIQ P9)와 원내 저선량 CT(캐논 Aquilion), 유방촬영·골밀도·24시간 홀터검사 장비를 갖추고 있습니다.
+                원내에 저선량 멀티슬라이스 CT(캐논 Aquilion)를 직접 보유해 필요 시 큰 병원 이동 없이 바로 촬영할 수 있으며, 정밀 초음파(GE LOGIQ P9)·유방촬영·골밀도·24시간 홀터검사까지 갖추고 있습니다.
               </p>
             </div>
 
